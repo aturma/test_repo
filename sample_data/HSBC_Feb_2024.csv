@@ -1,0 +1,11 @@
+Date,Merchant,Debit,Credit,Account,Running Balance
+2024-02-01,Target Store,89.99,,ACC-9876,3500.00
+2024-02-03,Salary Deposit,,-3200.00,ACC-9876,6700.00
+2024-02-05,CVS Pharmacy,34.56,,ACC-9876,6665.44
+2024-02-07,Uber Ride,18.75,,ACC-9876,6646.69
+2024-02-10,Verizon Wireless,75.00,,ACC-9876,6571.69
+2024-02-12,Costco Wholesale,156.89,,ACC-9876,6414.80
+2024-02-14,Restaurant - Valentine's Dinner,125.50,,ACC-9876,6289.30
+2024-02-15,Cash Deposit,,-500.00,ACC-9876,6789.30
+2024-02-18,Insurance Premium,245.00,,ACC-9876,6544.30
+2024-02-20,Cashback Reward,,-15.50,ACC-9876,6559.80

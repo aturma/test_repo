@@ -1,0 +1,11 @@
+Transaction Date,Description,Amount,Account Number,Card Last 4,Balance
+01/15/2024,Amazon.com Purchase,45.99,****1234,5678,2450.00
+01/16/2024,Payroll Deposit Direct,-2500.00,****1234,5678,4950.00
+01/17/2024,Starbucks Coffee,5.50,****1234,5678,4944.50
+01/18/2024,Shell Gas Station,52.30,****1234,5678,4892.20
+01/20/2024,Whole Foods Market,125.67,****1234,5678,4766.53
+01/22/2024,Netflix Subscription,15.99,****1234,5678,4750.54
+01/23/2024,ATM Withdrawal,100.00,****1234,5678,4650.54
+01/25/2024,Amazon Refund - Item Return,-25.99,****1234,5678,4676.53
+01/28/2024,Electric Bill Payment,89.45,****1234,5678,4587.08
+01/30/2024,Interest Earned,-3.25,****1234,5678,4590.33
